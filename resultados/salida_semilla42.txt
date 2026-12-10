@@ -1,0 +1,23 @@
+Parámetros: {"pop_size": 50, "generations": 100, "p_cross": 0.8, "p_mut": 0.01, "seed": 42, "n_bits": 22, "tournament_k": 3, "n_elite": 1, "lower": -1.0, "upper": 2.0}
+Gen   0 | mejor = 2.465944 | media = 0.8132 | diversidad = 0.988
+Gen  10 | mejor = 2.849765 | media = 2.7732 | diversidad = 0.244
+Gen  20 | mejor = 2.850274 | media = 2.7565 | diversidad = 0.052
+Gen  30 | mejor = 2.850274 | media = 2.6737 | diversidad = 0.053
+Gen  40 | mejor = 2.850274 | media = 2.7973 | diversidad = 0.042
+Gen  50 | mejor = 2.850274 | media = 2.7614 | diversidad = 0.039
+Gen  60 | mejor = 2.850274 | media = 2.7460 | diversidad = 0.021
+Gen  70 | mejor = 2.850274 | media = 2.6130 | diversidad = 0.049
+Gen  80 | mejor = 2.850274 | media = 2.6947 | diversidad = 0.056
+Gen  90 | mejor = 2.850274 | media = 2.7542 | diversidad = 0.053
+Gen 100 | mejor = 2.850274 | media = 2.7535 | diversidad = 0.035
+
+=== REPORTE DEL MEJOR INDIVIDUO ===
+Cromosoma : 1111001100111110111111
+x : 1.850540
+f(x) : 2.850274
+Generación de estabilización: 16
+Tiempo de ejecución: 0.0316 s
+
+=== VALIDACIÓN (búsqueda exhaustiva) ===
+Óptimo exhaustivo: x = 1.850547, f(x) = 2.850274
+Error absoluto del AG: 4.92e-08
