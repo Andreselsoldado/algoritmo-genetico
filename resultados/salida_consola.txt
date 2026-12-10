@@ -1,0 +1,25 @@
+C1      media=2.843763 desv=0.017821 min=2.7793 éxitos=21/30 IC95=0.52-0.83 conv=22.133333333333333 div=0.040007272727272745 evals=500 t=0.0350 mediaFinal=2.7401
+C2      media=2.607625 desv=0.302727 min=1.8504 éxitos=10/30 IC95=0.19-0.51 conv=30.466666666666665 div=0.027136363636363646 evals=190.0 t=0.0143 mediaFinal=2.5341
+C3      media=2.848751 desv=0.003097 min=2.8426 éxitos=24/30 IC95=0.63-0.90 conv=16.633333333333333 div=0.04058303030303032 evals=700.0 t=0.0702 mediaFinal=2.7339
+C4      media=2.816377 desv=0.113397 min=2.2500 éxitos=14/30 IC95=0.30-0.64 conv=56.86666666666667 div=0.007260606060606063 evals=1425.0 t=0.0281 mediaFinal=2.8071
+C5      media=2.850274 desv=0.000000 min=2.8503 éxitos=30/30 IC95=0.89-1.00 conv=51.8 div=0.7163321212121212 evals=500.0 t=0.0307 mediaFinal=1.9388
+C6      media=2.819276 desv=0.110172 min=2.2500 éxitos=19/30 IC95=0.46-0.78 conv=21.333333333333332 div=0.035806060606060626 evals=650 t=0.0343 mediaFinal=2.7287
+BA-20   media=2.849360 desv=0.001841 min=2.8418 éxitos=10/30 IC95=0.19-0.51 conv=None div=None evals=550.0 t=0.0178 mediaFinal=0.9744
+BA-50   media=2.850068 desv=0.000291 min=2.8491 éxitos=15/30 IC95=0.33-0.67 conv=None div=None evals=650 t=0.0461 mediaFinal=0.9699
+BA-100  media=2.850198 desv=0.000140 min=2.8497 éxitos=24/30 IC95=0.63-0.90 conv=None div=None evals=2750.0 t=0.0871 mediaFinal=0.9694
+Kruskal-Wallis H=74.627 p=1.11e-14
+C1 vs BA-50: U=592 p_holm=0.211 A12=0.658 fisher_holm=1
+C2 vs BA-20: U=290 p_holm=0.13 A12=0.323 fisher_holm=1
+C3 vs BA-100: U=671 p_holm=0.00835 A12=0.746 fisher_holm=1
+C4 vs BA-50: U=406 p_holm=0.603 A12=0.451 fisher_holm=1
+C5 vs BA-50: U=877 p_holm=1.54e-09 A12=0.974 fisher_holm=6.42e-05
+C6 vs BA-50: U=528 p_holm=0.603 A12=0.587 fisher_holm=1
+C2 vs C1: U=208 p_holm=0.00269 A12=0.232 fisher_holm=0.0829
+C3 vs C1: U=548 p_holm=0.563 A12=0.608 fisher_holm=1
+C4 vs C1: U=325 p_holm=0.3 A12=0.361 fisher_holm=0.923
+C5 vs C1: U=813 p_holm=3.67e-07 A12=0.903 fisher_holm=0.0194
+C6 vs C1: U=366 p_holm=0.603 A12=0.406 fisher_holm=1
+C7 {'p_mut': 0.045454545454545456, 'media': 2.847907415321091, 'desv': 0.012957866630708534, 'min': 2.779300028860712, 'exitos': 29, 'gen_conv': 22.366666666666667, 'diversidad': 0.31086545454545456, 'media_final': 2.396859955395401, 'tiempo': 0.03460147816667056}
+E1 1111001100111110111111 1.850540 2.850274 2.7535 0.0337 16 0.035
+E2 1111001100111110111111 1.850540 2.850274 2.6757 0.0676 22 0.044
+E3 1111001100111111001001 1.850547 2.850274 1.7220 0.0343 57 0.764
