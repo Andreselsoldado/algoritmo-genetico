@@ -1,0 +1,7 @@
+{
+ "pop_size": 50,
+ "generations": 100,
+ "p_cross": 0.8,
+ "p_mut": 0.01,
+ "seed": 42
+}
